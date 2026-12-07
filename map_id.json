@@ -1,0 +1,11 @@
+{
+  "tile_url": "https://earthengine.googleapis.com/v1/projects/appointment-letter-508704/maps/d5398a419c9efd6cfb23fac54d8069f4-0215c5f1569357ebad8394a3c0df59c9/tiles/{z}/{x}/{y}",
+  "updated_at": "2026-12-07T10:58:29Z",
+  "periode": {
+    "mulai": "2026-01-01",
+    "selesai": "2026-12-07"
+  },
+  "maks_awan_persen": 30,
+  "jumlah_scene": 46,
+  "catatan": "Dibuat otomatis oleh refresh_gee.py via GitHub Actions. AOI = batas konsesi BIB."
+}

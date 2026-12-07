@@ -1,0 +1,48 @@
+name: Sentinel-2 Auto Refresh
+
+on:
+  schedule:
+    # Jalan tiap 2 jam, di menit ke-17 (00:17, 02:17, 04:17, ... UTC)
+    - cron: '17 */2 * * *'
+  # Bisa juga dipencet manual dari tab "Actions" di GitHub
+  workflow_dispatch:
+
+# Izin supaya robot boleh commit map_id.json kembali ke repo
+permissions:
+  contents: write
+
+jobs:
+  refresh-sentinel:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ambil kode dari repo
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Pasang library (earthengine-api)
+        run: pip install -r requirements.txt
+
+      - name: Tulis kunci robot GEE dari Secrets
+        env:
+          KEY: ${{ secrets.GEE_SERVICE_ACCOUNT_KEY }}
+        run: echo "$KEY" > key.json
+
+      - name: Jalankan refresh (ambil tile Sentinel-2 terbaru)
+        run: python refresh_gee.py
+
+      - name: Hapus kunci (biar tidak ikut tersimpan)
+        if: always()
+        run: rm -f key.json
+
+      - name: Simpan map_id.json kembali ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add map_id.json
+          git diff --staged --quiet || git commit -m "chore: refresh Sentinel-2 map id"
+          git push
