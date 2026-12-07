@@ -46,8 +46,9 @@ print(f"[OK] Login GEE sebagai {service_account} (project {project_id})")
 with open(AOI_FILE, "r", encoding="utf-8") as f:
     aoi_fc = json.load(f)
 geom0 = aoi_fc["features"][0]["geometry"]   # ambil poligon fitur pertama
-aoi = ee.Geometry(geom0)
-print(f"[OK] AOI terbaca dari {AOI_FILE}")
+aoi_poligon = ee.Geometry(geom0)            # batas konsesi (lekukannya)
+aoi = aoi_poligon.bounds()                  # KOTAK PEMBATAS (bounding box) -> dipakai untuk clip
+print(f"[OK] AOI terbaca dari {AOI_FILE} (clip ke bounding box konsesi)")
 
 # ======================================================================
 # 3. SUSUN CITRA SENTINEL-2 BEBAS AWAN DI DALAM AOI
