@@ -1,11 +1,11 @@
 {
-  "tile_url": "https://earthengine.googleapis.com/v1/projects/appointment-letter-508704/maps/253912db56b5229afb6b49a365b89228-fb0614af4db962125f668360a506799c/tiles/{z}/{x}/{y}",
-  "updated_at": "2026-12-07T12:06:53Z",
+  "tile_url": "https://earthengine.googleapis.com/v1/projects/appointment-letter-508704/maps/1b8ad42aefeffa53ce2616c6950738e4-303bec2988c305451207dee94cad1819/tiles/{z}/{x}/{y}",
+  "updated_at": "2026-12-08T01:57:42Z",
   "periode": {
     "mulai": "2026-01-01",
-    "selesai": "2026-12-07"
+    "selesai": "2026-12-08"
   },
   "maks_awan_persen": 30,
-  "jumlah_scene": 46,
+  "jumlah_scene": 47,
   "catatan": "Dibuat otomatis oleh refresh_gee.py via GitHub Actions. AOI = batas konsesi BIB."
 }
