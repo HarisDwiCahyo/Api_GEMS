@@ -1,6 +1,6 @@
 {
-  "tile_url": "https://earthengine.googleapis.com/v1/projects/appointment-letter-508704/maps/9ebef060bb8aa2e68dabbca76aa58731-35aa3a9e7f1e5e7258770bf401fe6065/tiles/{z}/{x}/{y}",
-  "updated_at": "2026-12-20T12:11:02Z",
+  "tile_url": "https://earthengine.googleapis.com/v1/projects/appointment-letter-508704/maps/c9ffc35a77aa90dad6f2835e2ed0e7cc-d84877f469bf978a75698070c455de5b/tiles/{z}/{x}/{y}",
+  "updated_at": "2026-12-20T17:19:30Z",
   "periode": {
     "mulai": "2026-01-01",
     "selesai": "2026-12-20"
