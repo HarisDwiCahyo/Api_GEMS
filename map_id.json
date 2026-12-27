@@ -1,9 +1,9 @@
 {
-  "tile_url": "https://earthengine.googleapis.com/v1/projects/appointment-letter-508704/maps/d89461fb39d88ed8b67a5cf1384d415f-29e50db609db4ef1365ad501041eb03a/tiles/{z}/{x}/{y}",
-  "updated_at": "2026-12-26T23:39:25Z",
+  "tile_url": "https://earthengine.googleapis.com/v1/projects/appointment-letter-508704/maps/4a4b8ae0d0cf956c00b33bb7e39b6bbc-325dcbc1d7e9c01c209baac7f0c206e0/tiles/{z}/{x}/{y}",
+  "updated_at": "2026-12-27T05:41:42Z",
   "periode": {
     "mulai": "2026-01-01",
-    "selesai": "2026-12-26"
+    "selesai": "2026-12-27"
   },
   "maks_awan_persen": 30,
   "jumlah_scene": 47,
